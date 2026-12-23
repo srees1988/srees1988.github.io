@@ -302,17 +302,17 @@ Imagine a business user asking: **"Why did NPS decline last month?"**
 
 The system could:
 
-* Use SQL: Calculate the NPS movement.
+Use SQL: Calculate the NPS movement.
 
-* Use SQL: Identify the customer groups, states or categories where the largest declines occurred.
+Use SQL: Identify the customer groups, states or categories where the largest declines occurred.
 
-* Use those findings as retrieval filters: Focus on comments from the affected cohorts.
+Use those findings as retrieval filters: Focus on comments from the affected cohorts.
 
-* Use RAG: Retrieve relevant customer feedback.
+Use RAG: Retrieve relevant customer feedback.
 
-* Use an LLM: Identify recurring themes and summarise the evidence.
+Use an LLM: Identify recurring themes and summarise the evidence.
 
-* Synthesise the result: Return the quantitative movement alongside the qualitative customer voice.
+Synthesise the result: Return the quantitative movement alongside the qualitative customer voice.
 
 Instead of receiving: NPS declined by 6 points.
 
