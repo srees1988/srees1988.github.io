@@ -138,7 +138,7 @@ The system can then search for customer comments that are semantically similar t
 
 Conceptually:
 
-![](/images/blogs/15.rag-for-cust-comments/2.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/2.rag-for-cust-comments.png)
 
 This means we're searching by **meaning**, rather than simply searching for matching words.
 
@@ -154,7 +154,7 @@ This is where the generation part of RAG comes in. The retrieved comments become
 
 The overall flow becomes:
 
-![](/images/blogs/15.rag-for-cust-comments/3.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/3.rag-for-cust-comments.png)
 
 Instead of asking the LLM to answer from its general knowledge, we're giving it relevant customer feedback and asking it to reason over that evidence.
 
@@ -226,7 +226,7 @@ RAG can analyse:
 The system can then bring those findings together.
 Conceptually:
 
-![](/images/blogs/15.rag-for-cust-comments/4.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/4.rag-for-cust-comments.png)
 
 This is much more powerful than treating either technology as the answer to every analytics question.
 
@@ -248,7 +248,7 @@ This is where metadata filtering becomes valuable.
 
 A retrieval flow might become:
 
-![](/images/blogs/15.rag-for-cust-comments/5.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/5.rag-for-cust-comments.png)
 
 
 This combines the precision of structured filtering with the flexibility of semantic search.
@@ -261,7 +261,7 @@ Another misconception is that analysing customer feedback with an LLM means pass
 
 That's neither practical nor desirable. RAG changes the workflow.
 
-![](/images/blogs/15.rag-for-cust-comments/6.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/6.rag-for-cust-comments.png)
 
 This helps with:
 * Context-window limitations
@@ -294,7 +294,7 @@ This means traditional NLP, structured analytics and generative AI don't have to
 
 ### A Customer Voice Assistant
 
-![](/images/blogs/15.rag-for-cust-comments/7.rag-for-cust-comments.png
+![](/images/blogs/15.rag-for-cust-comments/7.rag-for-cust-comments.png)
 
 Putting these ideas together leads to something much more useful than a simple chatbot.
 
