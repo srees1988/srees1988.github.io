@@ -5,7 +5,7 @@ description: Sree's profile
 featured_image: /images/sree_on_side.jpg
 ---
 
-![](/images/sree_on_about.png)
+![](/images/sree_on_about.jpg)
 
 <style>
 body {
