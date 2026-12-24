@@ -294,7 +294,7 @@ This means traditional NLP, structured analytics and generative AI don't have to
 
 ### A Customer Voice Assistant
 
-![](/images/blogs/15.rag-for-cust-comments/7.rag-for-cust-comments.png)
+![](/images/blogs/15.rag-for-cust-comments/7.rag-for-cust-comments.jpg)
 
 Putting these ideas together leads to something much more useful than a simple chatbot.
 
