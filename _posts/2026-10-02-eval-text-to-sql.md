@@ -2,7 +2,7 @@
 title: 'Scoring AI Data Agents'
 author: "Sree"
 date: 2026-10-02 00:00:00
-featured_image: '/images/blogs/13.eval-text-to-sql/1.eval-text-to-sql.png'
+featured_image: '/images/blogs/13.eval-text-to-sql/1.eval-text-to-sql.jpg'
 excerpt: Beyond SQL Correctness
 description: "Why Correct SQL Doesn't Always Mean a Correct Answer?"
 tags: ["Agentic AI", "Text to SQL", "Enterprise Analytics", "Data Science"]
@@ -156,7 +156,7 @@ Depending on the question, these might come from:
 
 Consider a small evaluation set:
 
-![](/images/blogs/13.eval-text-to-sql/2.eval-text-to-sql.png)
+![](/images/blogs/13.eval-text-to-sql/2.eval-text-to-sql.jpg)
 
 The third question is particularly interesting. The SQL might execute successfully. But why did the agent calculate **3.6% instead of 3.2%?**
 
@@ -207,7 +207,7 @@ Sometimes the best response isn't SQL. It is:
 
 Knowing when not to generate SQL is part of reliability too.
 
-![](/images/blogs/13.eval-text-to-sql/3.eval-text-to-sql.png)
+![](/images/blogs/13.eval-text-to-sql/3.eval-text-to-sql.jpg)
 
 
 ### Building a Representative Test Set
@@ -244,7 +244,7 @@ It is testing whether the agent recognises ambiguity.
 ### Turning Evaluation into a scorecard
 The framework can then become a relatively simple scorecard.
 
-![](/images/blogs/13.eval-text-to-sql/4.eval-text-to-sql.png)
+![](/images/blogs/13.eval-text-to-sql/4.eval-text-to-sql.jpg)
 
 This gives us something much more useful than:
 
@@ -259,7 +259,7 @@ Some things are objective and should be tested deterministically. Others require
 
 For example:
 
-![](/images/blogs/13.eval-text-to-sql/5.eval-text-to-sql.png)
+![](/images/blogs/13.eval-text-to-sql/5.eval-text-to-sql.jpg)
 
 **Deterministic checks** are useful wherever there is an objective expected result.
 
@@ -325,7 +325,7 @@ That's where automated regression testing becomes useful.
 
 Conceptually:
 
-![](/images/blogs/13.eval-text-to-sql/6.eval-text-to-sql.png)
+![](/images/blogs/13.eval-text-to-sql/6.eval-text-to-sql.jpg)
 
 The same approved evaluation set can then be rerun whenever something important changes.
 

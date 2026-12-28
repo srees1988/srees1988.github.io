@@ -159,7 +159,7 @@ It needs to understand which definition applies in that particular analytics dom
 
 #### Business Definitions as Part of the Semantic Layer
 
-![](/images/blogs/14.biz-def-ai-agents/2.biz-def-ai-agents.png)
+![](/images/blogs/14.biz-def-ai-agents/2.biz-def-ai-agents.jpg)
 
 In a governed Text-to-SQL system, I don't want the LLM independently deciding what important business metrics mean.
 
