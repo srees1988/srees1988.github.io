@@ -20,7 +20,7 @@ author_bio: "Sree is a Marketing Data Scientist and writer specializing in AI, a
 
 To quickly identify the best performing categories in any sales dataset using quadrant analysis in Tableau.
 
-![](/images/blogs/3.data-viz-tableau1/Screenshot(63).png)
+![](/images/blogs/3.data-viz-tableau1/Screenshot(63).jpg)
 
 
 ### Details
@@ -36,14 +36,14 @@ text-align: justify}
 ##### Step 1: 
 Open a new Tableau file and import the 'superstore' public dataset into the workbook. In case if you haven't worked with Tableau before, please download the 'Tableau Public' from the following URL: https://public.tableau.com/en-us/s/download
 
-![](/images/blogs/3.data-viz-tableau1/Screenshot(29).png)
+![](/images/blogs/3.data-viz-tableau1/Screenshot(29).jpg)
 
 ##### Step 2: 
 Our objective is to evaluate the performance of various sub-categories based on sales and profit metrics. So, import 'Orders' table into the workspace; drag and drop aggregated 'Sales' and 'Profit' metrics into the rows & columns.
 
 <div class="gallery" data-columns="1">
 	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(30).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(39).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(39).jpg">
 </div>
 
 ##### Step 3: 
@@ -66,12 +66,12 @@ WINDOW_AVG(SUM([Sales]))
 Drag both reference line calculations to 'Detail' and the analytics pane. Edit both reference line calculations, one for sales and the other for profit.
 
 <div class="gallery" data-columns="1">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(41).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(42).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(44).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(45).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(46).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(47).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(41).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(42).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(44).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(45).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(46).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(47).jpg">
 </div>
 
 ##### Step 5: 
@@ -111,9 +111,9 @@ END
 Drag 'Quadrant (Colour Indicator') to colour and edit the table calculation; select 'sub-category' as specific dimensions.
 
 <div class="gallery" data-columns="1">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(48).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(49).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(50).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(48).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(49).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(50).jpg">
 </div>
 
 ##### Step 6: 
@@ -133,28 +133,28 @@ WINDOW_COUNT(COUNTD([Sub-Category]))
 For each one of these calculated fields: Edit table calculation & select 'sub-category' as specific dimensions.
 
 <div class="gallery" data-columns="1">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(51).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(52).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(53).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(54).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(51).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(52).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(53).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(54).jpg">
 </div>
 
 ##### Step 7: 
 Give a title, format axes and add reference lines.
 
 <div class="gallery" data-columns="1">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(55).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(56).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(57).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(58).png">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(59).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(55).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(56).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(57).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(58).jpg">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(59).jpg">
 </div>
 
 ##### Step 8: 
 Fix the size of the BI widget and set up the tooltip.
 
 <div class="gallery" data-columns="1">
-	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(60).png">
+	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(60).jpg">
 	<img src="/images/blogs/3.data-viz-tableau1/Screenshot(61).png">
 </div>
 
@@ -175,7 +175,7 @@ Profit Rank:
 ```
 ##### Step 9: Generate Insights:
 
-![](/images/blogs/3.data-viz-tableau1/Screenshot(63).png)
+![](/images/blogs/3.data-viz-tableau1/Screenshot(63).jpg)
 
 (1) We can clearly see from the quadrant plots that phones, storage and binders get sold the most by yielding maximum sales and profit to the superstore. So, let the sales team know how important those products are for our annual revenue.
 
